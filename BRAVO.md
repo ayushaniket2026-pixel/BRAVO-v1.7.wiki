@@ -1,4 +1,4 @@
-Welcome to the BRAVO-v1.7 wiki! BRAVO AI Mastery Class is a futuristic, beginner-friendly learning platform designed to help students confidently explore Artificial Intelligence, Python, website development, and modern AI tools.
+ https://b3731938-56f0-4c9e-9a70-3421969460f9-00-37jiggntqi8fu.pike.replit.dev/learn                                                                                                                                                        Welcome to the BRAVO-v1.7 wiki! BRAVO AI Mastery Class is a futuristic, beginner-friendly learning platform designed to help students confidently explore Artificial Intelligence, Python, website development, and modern AI tools.
 
 With the motto “Everyone starts with AI,” BRAVO guides learners through a simple journey: Learn → Practise → Build → Improve. Students can follow personalized learning plans based on their experience, interests, goals, available study time, and preferred learning style.
 
